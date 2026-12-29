@@ -1,7 +1,0 @@
-# Bao cao chua thong tin rieng tu email, tin nhan: khong dua len GitHub
-bao-cao/*
-!bao-cao/.gitkeep
-.env
-.env.*
-*.zip
-.claude/settings.local.json
